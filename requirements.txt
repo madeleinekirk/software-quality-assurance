@@ -1,0 +1,5 @@
+flask
+allpairspy
+bandit
+pandas
+scikit-learn

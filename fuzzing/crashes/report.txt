@@ -1,0 +1,6 @@
+Ok     testcases/tc1_invalid_utf8.txt  ->  exit 0
+Ok     testcases/tc2_empty.txt  ->  exit 0
+Ok     testcases/tc3_huge.txt  ->  exit 0
+Ok     testcases/tc4_nulls.txt  ->  exit 0
+Ok     testcases/tc5_binary.txt  ->  exit 0
+Crash  /dev/zero  ->  Killed by signal 9

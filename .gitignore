@@ -1,0 +1,17 @@
+# virtual environments
+.venv/
+*venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# generated or third-party files
+fuzzing/testcases/
+pairwise-testing/detr-main/
+pairwise-testing/results/test_case_*
+vulnerability-prediction/dataset/
+*.zip
