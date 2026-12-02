@@ -1,6 +1,6 @@
 # Software Quality Assurance
 
-Python projects from a graduate software quality assurance course, covering fuzzing, combinatorial testing, API testing, and machine-learning-based vulnerability prediction.
+Python workshop projects from a graduate software quality assurance course, covering fuzzing, combinatorial testing, API testing, and machine-learning-based vulnerability prediction.
 
 **Author:** Madeleine Kirk
 
